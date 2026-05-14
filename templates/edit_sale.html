@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Edit Sale</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100">
+
+<div class="max-w-xl mx-auto mt-16 bg-white p-8 rounded-xl shadow">
+
+    <h1 class="text-3xl font-bold mb-6">
+        Edit Sale
+    </h1>
+
+    <form method="POST">
+
+        <input type="date"
+               name="date"
+               value="{{ sale.date.strftime('%Y-%m-%d') }}"
+               class="w-full border p-3 mb-4 rounded-lg"
+               required>
+
+        <input type="text"
+               name="product"
+               value="{{ sale.product_name }}"
+               class="w-full border p-3 mb-4 rounded-lg"
+               required>
+
+        <input type="number"
+               name="quantity"
+               value="{{ sale.quantity }}"
+               class="w-full border p-3 mb-4 rounded-lg"
+               required>
+
+        <input type="number"
+               step="0.01"
+               name="price"
+               value="{{ sale.price }}"
+               class="w-full border p-3 mb-6 rounded-lg"
+               required>
+
+        <button type="submit"
+                class="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded-lg">
+
+            Update Sale
+
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
